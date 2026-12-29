@@ -10,11 +10,13 @@
     <div class='container'>
       <div class='header'>
         <form class='search'>
-          <button>Submit</button>
-          <input name='search' placeholder='Search'>
+          <button><img class='search-icon' src='images/search.svg' alt='search icon'></button>
+          <input name='search'>
         </form>
-        <div class='notifications'><button>notifications</button></div>
-        <div class='admin-menu'>Morgan Oakley</div>
+        <div class='profile-container'>
+          <button><img class='notifications' src='images/bell.svg' alt='notification icon'></button>
+          <div class='admin-menu'>Morgan Oakley</div>
+        </div>
         <div class='greeting'>
           <h3>Hi there,</h3>
           <h2>Morgan Oakley (@morgan)</h2>
@@ -29,19 +31,46 @@
         <div class='logo'>Dashboard</div>
         <nav>
           <ul>
-            <li><a href='index.html'>Home</a>
-            <li><a href='index.html'>Profile</a>
-            <li><a href='index.html'>Messages</a></li>
-            <li><a href='index.html'>History</a></li>
-            <li><a href='index.html'>Tasks</a></li>
-            <li><a href='index.html'>Community</a></li>
+            <li>
+              <img src='images/home.svg' alt='home icon'>
+              <a href='index.html'>Home</a>
+            </li>
+            <li>
+              <img src='images/user.svg' alt='profile icon'>
+              <a href='index.html'>Profile</a>
+            </li>
+            <li>
+              <img src='images/message-circle.svg' alt='messages icon'>
+              <a href='index.html'>Messages</a>
+            </li>
+            <li>
+              <img src='images/clock.svg' alt='history icon'>
+              <a href='index.html'>History</a>
+            </li>
+            <li>
+              <img src='images/check-circle.svg' alt='tasks icon'>
+              <a href='index.html'>Tasks</a>
+            </li>
+            <li>
+              <img src='images/users.svg' alt='community icon'>
+              <a href='index.html'>Community</a>
+            </li>
           </ul>
         </nav>
         <div class='misc'>
           <ul>
-            <li><a href='index.html'>Settings</a></li>
-            <li><a href='index.html'>Support</a></li>
-            <li><a href='index.html'>Privacy</a></li>
+            <li>
+              <img src='images/settings.svg' alt='settings icon'>
+              <a href='index.html'>Settings</a>
+            </li>
+            <li>
+              <img src='images/help-circle.svg' alt='support icon'>
+              <a href='index.html'>Support</a>
+            </li>
+            <li>
+              <img src='images/shield.svg' alt='privacy icon'>
+              <a href='index.html'>Privacy</a>
+            </li>
           </ul>
         </div>
       </div>
