@@ -42,3 +42,13 @@ h1, h2, h3, h4, h5, h6 {
   isolation: isolate;
 }
 /* End of CSS Reset */
+
+:root {
+  --blue: rgb(69	144	206);
+  --yellow: rgb(231	182	74);
+  --grey: rgb(227	232	239);
+  --profile-yellow: rgb(243	206	73);
+  --text-black: rgb(0 0 0);
+  --text-white: rgb(255 255 255);
+  --text-grey: rgb(99	99	99);
+}
