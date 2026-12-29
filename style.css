@@ -61,7 +61,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .header {
   display: grid;
-  grid-template: auto 1fr / 3fr 1fr 1fr 1fr;
+  grid-template: auto 1fr / 3fr 1fr;
   grid-column-start: 2; 
   gap: 1rem;
   padding: 1rem;
@@ -69,8 +69,26 @@ h1, h2, h3, h4, h5, h6 {
 
 input {
   background-color: var(--grey);
-  border: solid 0.2rem var(--text-grey);
+  border: solid 0.2rem var(--grey);
   border-radius: 1rem;
+  width: 40rem;
+}
+
+form {
+  display: grid;
+  grid-auto-flow: column;
+  place-content: center flex-start;
+}
+
+.header button {
+  background-color: rgba(255, 255, 255, 0);
+  border: none;
+}
+
+.profile-container {
+  display: grid;
+  grid-auto-flow: column;
+  place-content: center flex-end;
 }
 
 .greeting {
@@ -85,7 +103,6 @@ input {
 .button-container {
   display: grid;
   grid-template: auto / repeat(3, 1fr);
-  grid-column: 2 / 5;
   place-items: center;
 }
 
@@ -98,7 +115,6 @@ input {
 }
 
 .admin-menu {
-  grid-column: 3 / 5;
 }
 
 .sidebar {
@@ -121,7 +137,13 @@ input {
 
 .sidebar li {
   display: grid;
-  grid-template: auto / 1fr 2fr;
+  grid-auto-flow: column;
+  place-content: center flex-start;
+  gap: 1rem;
+}
+
+.sidebar img {
+  filter: invert(100%);
 }
 
 .sidebar a {
