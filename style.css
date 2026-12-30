@@ -231,9 +231,21 @@ form {
 }
 
 .projects > div {
+  display: grid;
+  grid-template-rows: auto auto 1fr;
   border-left: solid 0.5rem var(--yellow);
   padding: 1.5rem;
   border-radius: .5rem;
+  align-content: start;
+  row-gap: 1rem;
+}
+
+.action-block {
+  place-self: end;
+}
+
+.projects div img {
+  height: 1.5rem;
 }
 
 .divider {
