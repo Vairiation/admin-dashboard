@@ -43,6 +43,17 @@ h1, h2, h3, h4, h5, h6 {
 }
 /* End of CSS Reset */
 
+/* Start Font Embed */
+.roboto-<uniquifier> {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+/* End Font Embed */
+
 :root {
   --blue: rgb(69	144	206);
   --yellow: rgb(231	182	74);
@@ -51,6 +62,7 @@ h1, h2, h3, h4, h5, h6 {
   --text-black: rgb(0 0 0);
   --text-white: rgb(255 255 255);
   --text-grey: rgb(99	99	99);
+  font-family: "Roboto";
 }
 
 .container {
