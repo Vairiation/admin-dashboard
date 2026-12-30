@@ -71,6 +71,11 @@ h1, h2, h3, h4, h5, h6 {
   max-height: 100vh;
 }
 
+.container button {
+  background-color: rgba(255, 255, 255, 0);
+  border: none;
+}
+
 .header {
   display: grid;
   grid-template: auto 1fr / 3fr 1fr;
@@ -89,12 +94,7 @@ input {
 form {
   display: grid;
   grid-auto-flow: column;
-  place-content: center flex-start;
-}
-
-.header button {
-  background-color: rgba(255, 255, 255, 0);
-  border: none;
+  place-content: center start;
 }
 
 .profile-container {
